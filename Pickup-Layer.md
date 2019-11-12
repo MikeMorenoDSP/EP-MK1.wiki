@@ -1,5 +1,1 @@
-### Lowpass Filter
-### Hyperbolic Tangent
-### Waveshaper
-### Buzz Layer
-### Highpass Filter
+The pickup model is a parallel layer with nonlinear distortion. First, the sum of the three layers are sent to a 2-pole low-pass filter to get a cleaner tone on the higher notes. Then, the signal goes through a soft clipper which then goes a waveshaping process to enhance the even harmonics with the symmetry parameter. Finally, it gets normalized and rectified using a high-pass filter fundamental frequency.
