@@ -1,1 +1,1 @@
-The hammer layer was synthesized using a high-precision audio ramp generator object `vline~` going through a cosine waveshaper `cos~`. The result is a pulse with a length in milliseconds equal to one period of our fundamental frequency.
+The **hammer layer** was synthesized using a high-precision audio ramp generator object `vline~` going through a cosine waveshaper `cos~`. The result is a pulse with a length in milliseconds equal to one period of our fundamental frequency.
