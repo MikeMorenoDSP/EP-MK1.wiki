@@ -10,3 +10,5 @@ The inlets parameters for `b.resonator~` are the following:
 2. float - sets the central cutoff frequency in hertz.
 3. float - sets the filter’s resonance (Q).
 4. bang - reinitialize the filter’s internal state.
+
+![](https://raw.githubusercontent.com/MikeMorenoAudio/EP-MK1/master/tutorial/images/02-Tone_Bar.png)
