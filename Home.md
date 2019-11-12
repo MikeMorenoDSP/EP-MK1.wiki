@@ -1,4 +1,4 @@
-EP-MK1 is a synthesized electric piano made using modal synthesis in Pure Data.
+EP-MK1 is a synthesized electric piano made with Pure Data and Camomile.
 
 The resulting sound is a combination of four layers:
 - [Hammer Layer](https://github.com/MikeMorenoAudio/EP-MK1/wiki/Hammer-Layer): the excitation source for the tone bar and tine layer.
