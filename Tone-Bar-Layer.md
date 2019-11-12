@@ -1,4 +1,4 @@
-The tone bar’s only component is a resonant band-pass filter with constant skirt, better known as a resonator in modal synthesis. Sending a source of excitation to the resonator will output a decaying sine wave oscillating at the filter’s frequency. The sine wave’s  decay time is determined by the filter’s resonance (Q).
+The tone bar’s only component is a resonant band-pass filter with constant skirt, better known as a **resonator** in modal synthesis. Sending a source of excitation to the resonator will output a decaying sine wave oscillating at the filter’s frequency. The sine wave’s  decay time is determined by the filter’s resonance (Q).
 
 In this instrument the abstraction `b.resonator~` from the mkmr library is being used, but there are plenty of resonators to choose from for Pure Data:
 - `resonator~` from the else library: [Download at GitHub](https://github.com/porres/pd-else/releases) or Deken
