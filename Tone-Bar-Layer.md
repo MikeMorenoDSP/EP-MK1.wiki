@@ -3,7 +3,7 @@ The tone bar’s only component is a resonant band-pass filter with constant ski
 In this instrument the abstraction `b.resonator~` from the mkmr library is being used, but there are plenty of resonators to choose from for Pure Data:
 - `resonator~` from the else library: [Download at GitHub](https://github.com/porres/pd-else/releases) or Deken
 - `filtercoeff.mmb` or `filtercoeff.mmb~` set at “resonant” from the mmb library: [Download at GitHub](https://github.com/dotmmb/mmb)
-- hv.filter set at “bandpass 1” from the heavy library: [Download at GitHub](https://github.com/enzienaudio/heavylib)
+- `hv.filter` set at “bandpass 1” from the heavy library: [Download at GitHub](https://github.com/enzienaudio/heavylib)
 
 The inlets parameters for [b.resonator~] are the following:
 signal - signal to be filtered or excite the resonator.
