@@ -4,4 +4,5 @@
 - [Tine Layer](https://github.com/MikeMorenoAudio/EP-MK1/wiki/Tine-Layer)   
 - [Pickup Layer](https://github.com/MikeMorenoAudio/EP-MK1/wiki/Pickup-Layer)
 - [MIDI Implementation](https://github.com/MikeMorenoAudio/EP-MK1/wiki/MIDI-Implementation)
-- [Demos](https://github.com/pierreguillot/Camomile/wiki/Demos-and-tutorials)   
+- [Demos](https://github.com/pierreguillot/Camomile/wiki/Demos-and-tutorials)
+- [References](https://github.com/pierreguillot/Camomile/wiki/References)      
