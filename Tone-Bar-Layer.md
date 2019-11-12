@@ -5,8 +5,8 @@ In this instrument the abstraction `b.resonator~` from the mkmr library is being
 - `filtercoeff.mmb` or `filtercoeff.mmb~` set at “resonant” from the mmb library: [Download at GitHub](https://github.com/dotmmb/mmb)
 - `hv.filter` set at “bandpass 1” from the heavy library: [Download at GitHub](https://github.com/enzienaudio/heavylib)
 
-The inlets parameters for [b.resonator~] are the following:
-signal - signal to be filtered or excite the resonator.
-float - sets the central cutoff frequency in hertz.
-float - sets the filter’s resonance (Q).
-bang - reinitialize the filter’s internal state.
+The inlets parameters for `b.resonator~` are the following:
+1. signal - signal to be filtered or excite the resonator.
+2. float - sets the central cutoff frequency in hertz.
+3. float - sets the filter’s resonance (Q).
+4. bang - reinitialize the filter’s internal state.
